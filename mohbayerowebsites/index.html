@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Moh Bayero — Portfolio</title>
+<meta name="description" content="Portfolio of Moh Bayero — Web developer & designer" />
+<link rel="stylesheet" href="style.css">
+<!-- SEO / Social preview -->
+<meta property="og:title" content="Moh Bayero - Portfolio">
+<meta property="og:description" content="Explore the portfolio of Moh Bayero — projects, skills and contact.">
+<meta property="og:image" content="images/your-photo.jpg">
+<meta property="og:url" content="https://mohbayerowebsites.netlify.app">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.png">
+</head>
+<link rel="stylesheet" href="portfolio.css">
+<body><div class="wrap">
+<header class="topbar" role="banner">
+<div class="brand">
+<!-- LOGO PLACEHOLDER: Replace images/your-logo.png with your logo file -->
+<img src="images/logo.jpg" alt="Moh Bayero logo" class="logo" id="logoImg">
+<div class="brand-text">
+          <div style="font-weight:700">Moh Bayero</div>
+          <div style="font-size:12px;color:var(--muted)">Computer Scicence student • Frontend dev</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <ul id="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <button id="themeToggle" class="btn ghost" aria-pressed="false" title="Toggle theme">🌙</button>
+        <div id="hamb" class="hamburger" aria-label="Open menu" title="Menu" role="button" tabindex="0"><span></span></div>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main>
+      <!-- left column (content) -->
+      <div>
+        <!-- hero -->
+        <section id="home" class="card hero reveal" aria-labelledby="hero-heading">
+          <div class="hero-left">
+            <h1 id="hero-heading" class="hero-title">Hi — I'm <span style="font-weight:900">Moh Bayero</span></h1>
+            <p class="hero-sub">A Member of Codex CyberSquad<br>I design and build accessible, responsive websites. I study Computer Scicence and love coding projects that solve problems.</p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn">View Projects</a>
+              <a href="#contact" class="btn ghost">Contact Me</a>
+            </div>
+            <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Firebase</span>
+            </div>
+          </div>
+
+          <!-- right: avatar -->
+          <div class="hero-right">
+            <div class="avatar" role="img" aria-label="Photo of Moh Bayero">
+              <!-- Replace this src with your actual filename if different -->
+              <img src="images/Moh suite.jpg" alt="Moh Bayero">
+            </div>
+          </div>
+        </section>
+
+        <!-- projects -->
+        <section id="projects" class="reveal">
+          <h2>Selected Projects</h2>
+          <div class="projects-grid">
+            <article class="project reveal">
+              <div>
+                <strong>Banking App</strong>
+                <p class="muted">HTML • CSS • JavaScript</p>
+              </div>
+              <div style="margin-top:8px"><a class="btn ghost" href="https://mohbayero-banking-app.netlify.app">Preview</a> <a class="btn" href="#">Source</a></div>
+            </article>
+
+            <article class="project reveal">
+              <div>
+                <strong>Community   Websites</strong>
+                <p class="muted">Responsive • Animations</p>
+              </div>
+              <div style="margin-top:8px"><a class="btn ghost" href="https://mohbayero-community-website.netlify.app">Preview</a> <a class="btn" href="#">Source</a></div>
+            </article>
+
+            <article class="project reveal">
+              <div>
+                <strong>School websites</strong>
+                <p class="muted">Flutter • Firebase</p>
+              </div>
+              <div style="margin-top:8px"><a class="btn ghost" href="https://mohbayero-school-website.netlify.app">Try</a> <a class="btn" href="#">Source</a></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- video -->
+        <section id="video" class="reveal">
+          <h2>Featured Video</h2>
+          <div class="card" style="padding:0;overflow:hidden">
+            
+            <video controls playsinline style="width:100%;height:30%;display:block" poster="">
+              <source src="images/videos.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="reveal">
+          <h2>FAQ</h2>
+          <div class="faq-item">
+            <div class="faq-q">What services do you offer?</div>
+            <div class="faq-a">I build responsive websites, interactive frontends, and small web apps. I also help with UI/UX and deployments.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">How can I hire you?</div>
+            <div class="faq-a">Contact me via WhatsApp or email (info in contact section) — I'm available for freelance & internships.</div>
+          </div>
+        </section>
+
+        <!-- testimonials -->
+        <section id="testimonials" class="reveal">
+          <h2>Testimonials</h2>
+          <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+            <div class="testimonial active">“Moh is very dependable and builds excellent UIs.” — Client A</div>
+            <div class="testimonial">“Great communication and attention to detail.” — Client B</div>
+
+            <div style="display:flex;gap:8px">
+              <button id="prev" class="btn ghost">Prev</button>
+              <button id="next" class="btn">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- blog -->
+        <section id="blog" class="reveal">
+          <h2>Blog</h2>
+          <div style="display:grid;gap:10px">
+            <article class="blog-card">
+              <h3>My Learning Path</h3>
+              <p>I started with small web projects, building up to larger apps by practicing daily and studying modern tools...</p>
+              <div style="margin-top:8px"><span class="read-more" style="cursor:pointer;color:#fff;font-weight:700">Read more</span></div>
+            </article>
+
+            <article class="blog-card">
+              <h3>Tips for Beginners</h3>
+              <p>Practice consistently, build projects that interest you, and use version control to track progress...</p>
+              <div style="margin-top:8px"><span class="read-more" style="cursor:pointer;color:#fff;font-weight:700">Read more</span></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- gallery -->
+        <section id="gallery" class="reveal">
+          <h2>Gallery</h2>
+          <div class="gallery">
+            <img src="images/bank app.jpg" alt="g1">
+            <img src="images/cal.png" alt="g2">
+            <img src="images/codex.jpg" alt="g3">
+          </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="reveal">
+          <h2>Contact</h2>
+          <div class="card" style="display:flex;flex-direction:column;gap:8px">
+            <div><strong>Phone / WhatsApp:</strong> <a style="color:#818080" href="https://wa.me/2349064564394">+234 906 456 4394</a></div>
+            <div><strong>Email:</strong> <a style="color:#818080" href="mailto:mohbayero@gmail.com">mohbayero@gmail.com</a></div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <a class="btn ghost" href="https://www.facebook.com/MohBayero" target="_blank" rel="noopener">Facebook</a>
+              <a class="btn ghost" href="https://github.com/mohbayero1si=SVxkgM2pyQtrUEXi" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn ghost" href=" https://www.instagram.com/bayero000?igsh=OXg1eXg5bmNsYzdj" target="_blank" rel="noopener">Instagram</a>
+              <a class="btn ghost" href="https://x.com/BayeroMoh?t=qP9lEV9gZPrwAWUfA6ndsA&s=09" target="_blank" rel="noopener">X</a>
+              <a class="btn ghost" href="https://youtube.com/@mohbayero?si=SVxkgM2pyQtrUEXi" target="_blank" rel="noopener">YouTube</a>
+              <a class="btn ghost" href="https://www.linkedin.com/in/moh-bayero-045220397?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- right column (sidebar) -->
+      <aside style="position:relative">
+        <div class="card reveal" aria-labelledby="about-heading">
+          <h3 id="about-heading" style="color:#818080">About me</h3>
+          <p class="muted">The Craftsperson (Focus on Detail & UX) This style highlights your commitment to quality, user experience, and the details of front-end work. <br> The Bridge Between Vision and Reality I'm a Frontend Developer who believes that the best websites are built on a foundation of elegant code and a deep empathy for the user.<br> I don't just write code; I craft experiences.<br> My work is the intersection where design vision meets technical possibility, turning complex ideas into intuitive, high-performance interfaces. <br>From pixel-perfect layouts to blazing-fast performance and seamless accessibility, I thrive on the challenge of making the web a beautiful and functional place for everyone.</p>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:12px 0" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn ghost" href="#contact">Hire me</a>
+            <a class="btn" href="#projects">My work</a>
+          </div>
+        </div>
+
+        <div class="card reveal" style="margin-top:14px">
+          <h4 style="color:#818080">Skills</h4>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">React</span>
+            <span class="chip">Firebase</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer style="margin-top:20px">
+      <div style="color:rgba(255,255,255,0.9)">© <span id="year"></span> Moh Bayero — Built with ❤</div>
+    </footer>
+  </div>
+
+  <!-- lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+    <img alt="preview">
+  </div>
+
+  <!-- floating WhatsApp -->
+  <a class="whatsapp" href="https://wa.me/2349064564394" target="_blank" rel="noopener">WhatsApp</a>
+
+  <script>
+    // ---------- helpers ----------
+    const $ = (s, r=document) => r.querySelector(s);
+    const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+
+    // navbar hamburger
+    const hamb = document.getElementById('hamb');
+    const menu = document.getElementById('menu');
+    hamb.addEventListener('click', ()=> menu.classList.toggle('show'));
+    hamb.addEventListener('keypress', (e)=>{ if(e.key==='Enter') menu.classList.toggle('show') });
+
+    // theme toggle (persist)
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const savedTheme = localStorage.getItem('mb-theme');
+    if(savedTheme) html.setAttribute('data-theme', savedTheme);
+    themeToggle.addEventListener('click', ()=>{
+      const current = html.getAttribute('data-theme') === 'dark';
+      html.setAttribute('data-theme', current ? 'light' : 'dark');
+      localStorage.setItem('mb-theme', current ? 'light' : 'dark');
+      themeToggle.setAttribute('aria-pressed', String(!current));
+      themeToggle.textContent = current ? '🌙' : '☀';
+    });
+    // set button initial icon
+    themeToggle.textContent = (html.getAttribute('data-theme') === 'dark') ? '☀' : '🌙';
+
+    // reveal on scroll
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(en=>{
+        if(en.isIntersecting) en.target.classList.add('show');
+      });
+    }, {threshold:0.12});
+    $$('.reveal').forEach(e=>io.observe(e));
+
+    // FAQ accordion
+    $$('.faq-q').forEach(q=>{
+      q.addEventListener('click', ()=> {
+        const parent = q.parentElement;
+        parent.classList.toggle('open');
+        const a = q.nextElementSibling;
+        if(parent.classList.contains('open')) a.style.display='block'; else a.style.display='none';
+      });
+    });
+
+    // testimonials slider
+    const testimonials = $$('.testimonial');
+    let tIndex = 0;
+    const showTest = i => {
+      testimonials.forEach(t => t.classList.remove('active'));
+      if(testimonials[i]) testimonials[i].classList.add('active');
+    }
+    showTest(tIndex);
+    $('#next').addEventListener('click', ()=> { tIndex = (tIndex+1) % testimonials.length; showTest(tIndex); });
+    $('#prev').addEventListener('click', ()=> { tIndex = (tIndex-1 + testimonials.length) % testimonials.length; showTest(tIndex); });
+    // auto rotate
+    if(testimonials.length > 1) setInterval(()=>{ tIndex = (tIndex+1) % testimonials.length; showTest(tIndex); }, 6000);
+
+    // blog read more toggles
+    $$('.read-more').forEach(btn => {
+      btn.addEventListener('click', ()=> {
+        const card = btn.closest('.blog-card');
+        card.classList.toggle('expanded');
+        const p = card.querySelector('p');
+        if(card.classList.contains('expanded')) { p.style.maxHeight='500px'; btn.textContent='Show less'; }
+        else { p.style.maxHeight='60px'; btn.textContent='Read more'; }
+      });
+    });
+
+    // gallery lightbox
+    const lightbox = $('#lightbox');
+    const lightImg = lightbox.querySelector('img');
+    $$('.gallery img').forEach(img=>{
+      img.addEventListener('click', ()=> {
+        lightImg.src = img.src;
+        lightbox.classList.add('show');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+    lightbox.addEventListener('click', ()=> {
+      lightbox.classList.remove('show');
+      lightbox.setAttribute('aria-hidden','true');
+      lightImg.src = '';
+    });
+
+    // smooth anchor scrolling fallback for older browsers handled by CSS scroll-behavior
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+          // close mobile menu if open
+          if(menu.classList.contains('show')) menu.classList.remove('show');
+        }
+      });
+    });
+
+    // set year
+    $('#year').textContent = new Date().getFullYear();
+
+    // accessibility: close lightbox with Esc
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape'){
+        if(lightbox.classList.contains('show')) lightbox.click();
+        if(menu.classList.contains('show')) menu.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>
